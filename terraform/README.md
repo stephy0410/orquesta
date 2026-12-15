@@ -51,6 +51,7 @@ terraform apply \
 - SNS SMS también arranca en *sandbox*: cada teléfono destino se verifica con `aws sns create-sms-sandbox-phone-number --phone-number +52…` y el código que llega por SMS.
 - Costo aproximado: unos USD 5–10 al mes (IP pública de RDS, KMS, Secrets Manager y alarmas); RDS micro, Lambda, API Gateway, SQS y CloudFront entran en la capa gratuita. `terraform destroy` lo borra todo.
 - La llave de Stripe se pasa con `TF_VAR_stripe_secret_key`; sin ella los pagos usan el PSP simulado.
+- Pasos para apagar la demo y volver a levantarla (verificación de SES, datos de demo, link nuevo): [`docs/levantar-aws.md`](../docs/levantar-aws.md).
 
 ## Comandos principales
 
